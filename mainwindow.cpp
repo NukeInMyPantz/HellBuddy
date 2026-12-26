@@ -1,5 +1,6 @@
 #include "mainwindow.h"
 #include "ui_mainwindow.h"
+#include <QTimer>
 
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent)
@@ -167,6 +168,34 @@ MainWindow::MainWindow(QWidget *parent)
 
     // Remove the default OS title bar and set fixed size
     setWindowFlags(windowFlags() | Qt::FramelessWindowHint | Qt::WindowStaysOnTopHint);
+	
+	// Hold the hotkeys only while Helldivers 2 is focused
+    auto *focusTimer = new QTimer(this);
+    connect(focusTimer, &QTimer::timeout, this, [this, active = true]() mutable {
+        wchar_t title[256] = {0};
+        GetWindowTextW(GetForegroundWindow(), title, 256);
+        bool inGame = QString::fromWCharArray(title) == QString::fromUtf8("HELLDIVERS™ 2");
+        HWND hwnd = reinterpret_cast<HWND>(winId());
+
+        if (!inGame) {
+            for (int i = 0; i < 8; ++i) {
+                UnregisterHotKey(hwnd, i);
+                UnregisterHotKey(hwnd, i + 100);
+            }
+            UnregisterHotKey(hwnd, 999999);
+        } else if (!active) {
+            QFile f(QCoreApplication::applicationDirPath() + "/user_data.json");
+            if (!f.open(QIODevice::ReadOnly)) return;
+            QJsonArray keys = QJsonDocument::fromJson(f.readAll()).object().value("keybinds").toArray();
+            for (int i = 0; i < 8; ++i) {
+                int vk = stringHexToInt(keys[i].toObject()["key_code"].toString());
+                RegisterHotKey(hwnd, i, 0, vk);
+                RegisterHotKey(hwnd, i + 100, MOD_SHIFT, vk);
+            }
+        }
+        active = inGame;
+    });
+    focusTimer->start(200);
 }
 
 MainWindow::~MainWindow()

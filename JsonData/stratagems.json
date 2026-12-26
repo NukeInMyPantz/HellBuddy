@@ -1,1004 +1,126 @@
 [
-  {
-    "name": "Machine Gun",
-    "sequence": [
-      "S",
-      "A",
-      "S",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "name": "Anti-Materiel Rifle",
-    "sequence": [
-      "S",
-      "A",
-      "D",
-      "W",
-      "S"
-    ]
-  },
-  {
-    "name": "Stalwart",
-    "sequence": [
-      "S",
-      "A",
-      "S",
-      "W",
-      "W",
-      "A"
-    ]
-  },
-  {
-    "name": "Expendable Anti-Tank",
-    "sequence": [
-      "S",
-      "S",
-      "A",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "name": "Recoilless Rifle",
-    "sequence": [
-      "S",
-      "A",
-      "D",
-      "D",
-      "A"
-    ]
-  },
-  {
-    "name": "Flamethrower",
-    "sequence": [
-      "S",
-      "A",
-      "W",
-      "S",
-      "W"
-    ]
-  },
-  {
-    "name": "Autocannon",
-    "sequence": [
-      "S",
-      "A",
-      "S",
-      "W",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "name": "Heavy Machine Gun",
-    "sequence": [
-      "S",
-      "A",
-      "W",
-      "S",
-      "S"
-    ]
-  },
-  {
-    "name": "Airburst Rocket Launcher",
-    "sequence": [
-      "S",
-      "W",
-      "W",
-      "A",
-      "D"
-    ]
-  },
-  {
-    "name": "Commando",
-    "sequence": [
-      "S",
-      "A",
-      "W",
-      "S",
-      "D"
-    ]
-  },
-  {
-    "name": "Railgun",
-    "sequence": [
-      "S",
-      "D",
-      "S",
-      "W",
-      "A",
-      "D"
-    ]
-  },
-  {
-    "name": "Spear",
-    "sequence": [
-      "S",
-      "S",
-      "W",
-      "S",
-      "S"
-    ]
-  },
-  {
-    "name": "StA-X3 W.A.S.P. Launcher",
-    "sequence": [
-      "S",
-      "S",
-      "W",
-      "S",
-      "D"
-    ]
-  },
-  {
-    "name": "CQC-20",
-    "sequence": ["S", "A", "D", "A", "W"]
-  },
-  {
-    "name": "Orbital Gatling Barrage",
-    "sequence": [
-      "D",
-      "S",
-      "A",
-      "W",
-      "W"
-    ]
-  },
-  {
-    "name": "Orbital Airburst Strike",
-    "sequence": [
-      "D",
-      "D",
-      "D"
-    ]
-  },
-  {
-    "name": "Orbital 120MM HE Barrage",
-    "sequence": [
-      "D",
-      "D",
-      "S",
-      "A",
-      "D",
-      "S"
-    ]
-  },
-  {
-    "name": "Orbital 380MM HE Barrage",
-    "sequence": [
-      "D",
-      "S",
-      "W",
-      "W",
-      "A",
-      "S",
-      "S"
-    ]
-  },
-  {
-    "name": "Orbital Walking Barrage",
-    "sequence": [
-      "D",
-      "S",
-      "D",
-      "S",
-      "D",
-      "S"
-    ]
-  },
-  {
-    "name": "Orbital Laser",
-    "sequence": [
-      "D",
-      "S",
-      "W",
-      "D",
-      "S"
-    ]
-  },
-  {
-    "name": "Orbital Napalm Barrage",
-    "sequence": [
-      "D",
-      "D",
-      "S",
-      "A",
-      "D",
-      "W"
-    ]
-  },
-  {
-    "name": "Orbital Railcannon Strike",
-    "sequence": [
-      "D",
-      "W",
-      "S",
-      "S",
-      "D"
-    ]
-  },
-  {
-    "name": "Eagle Strafing Run",
-    "sequence": [
-      "W",
-      "D",
-      "D"
-    ]
-  },
-  {
-    "name": "Eagle Airstrike",
-    "sequence": [
-      "W",
-      "D",
-      "S",
-      "D"
-    ]
-  },
-  {
-    "name": "Eagle Cluster Bomb",
-    "sequence": [
-      "W",
-      "D",
-      "S",
-      "S",
-      "D"
-    ]
-  },
-  {
-    "name": "Eagle Napalm Airstrike",
-    "sequence": [
-      "W",
-      "D",
-      "S",
-      "W"
-    ]
-  },
-  {
-    "name": "Jump Pack",
-    "sequence": [
-      "S",
-      "W",
-      "W",
-      "S",
-      "W"
-    ]
-  },
-  {
-    "name": "Eagle Smoke Strike",
-    "sequence": [
-      "W",
-      "D",
-      "W",
-      "S"
-    ]
-  },
-  {
-    "name": "Eagle 110MM Rocket Pods",
-    "sequence": [
-      "W",
-      "D",
-      "W",
-      "A"
-    ]
-  },
-  {
-    "name": "Eagle 500KG Bomb",
-    "sequence": [
-      "W",
-      "D",
-      "S",
-      "S",
-      "S"
-    ]
-  },
-  {
-    "name": "Fast Recon Vehicle",
-    "sequence": [
-      "A",
-      "S",
-      "D",
-      "S",
-      "D",
-      "S",
-      "W"
-    ]
-  },
-  {
-    "name": "Orbital Precision Strike",
-    "sequence": [
-      "D",
-      "D",
-      "W"
-    ]
-  },
-  {
-    "name": "Orbital Gas Strike",
-    "sequence": [
-      "D",
-      "D",
-      "S",
-      "D"
-    ]
-  },
-  {
-    "name": "Orbital EMS Strike",
-    "sequence": [
-      "D",
-      "D",
-      "A",
-      "S"
-    ]
-  },
-  {
-    "name": "Orbital Smoke Strike",
-    "sequence": [
-      "D",
-      "D",
-      "S",
-      "W"
-    ]
-  },
-  {
-    "name": "HMG Emplacement",
-    "sequence": [
-      "S",
-      "W",
-      "A",
-      "D",
-      "D",
-      "A"
-    ]
-  },
-  {
-    "name": "Shield Generator Relay",
-    "sequence": [
-      "S",
-      "S",
-      "A",
-      "D",
-      "A",
-      "D"
-    ]
-  },
-  {
-    "name": "Tesla Tower",
-    "sequence": [
-      "S",
-      "W",
-      "D",
-      "W",
-      "A",
-      "D"
-    ]
-  },
-  {
-    "name": "Grenadier Battlement",
-    "sequence": [
-      "S",
-      "D",
-      "S",
-      "A",
-      "D"
-    ]
-  },
-  {
-    "name": "Anti-Personnel Minefield",
-    "sequence": [
-      "S",
-      "A",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "name": "Supply Pack",
-    "sequence": [
-      "S",
-      "A",
-      "S",
-      "W",
-      "W",
-      "S"
-    ]
-  },
-  {
-    "name": "Grenade Launcher",
-    "sequence": [
-      "S",
-      "A",
-      "W",
-      "A",
-      "S"
-    ]
-  },
-  {
-    "name": "Laser Cannon",
-    "sequence": [
-      "S",
-      "A",
-      "S",
-      "W",
-      "A"
-    ]
-  },
-  {
-    "name": "Incendiary Mines",
-    "sequence": [
-      "S",
-      "A",
-      "A",
-      "S"
-    ]
-  },
-  {
-    "name": "Guard Dog Rover",
-    "sequence": [
-      "S",
-      "W",
-      "A",
-      "W",
-      "D",
-      "D"
-    ]
-  },
-  {
-    "name": "Ballistic Shield Backpack",
-    "sequence": [
-      "S",
-      "A",
-      "S",
-      "S",
-      "W",
-      "A"
-    ]
-  },
-  {
-    "name": "Arc Thrower",
-    "sequence": [
-      "S",
-      "D",
-      "S",
-      "W",
-      "A",
-      "A"
-    ]
-  },
-  {
-    "name": "Anti-Tank Mines",
-    "sequence": [
-      "S",
-      "A",
-      "W",
-      "W"
-    ]
-  },
-  {
-    "name": "Quasar Cannon",
-    "sequence": [
-      "S",
-      "S",
-      "W",
-      "A",
-      "D"
-    ]
-  },
-  {
-    "name": "Shield Generator Pack",
-    "sequence": [
-      "S",
-      "W",
-      "A",
-      "D",
-      "A",
-      "D"
-    ]
-  },
-  {
-    "name": "Gas Mine",
-    "sequence": [
-      "S",
-      "A",
-      "A",
-      "D"
-    ]
-  },
-  {
-    "name": "Machine Gun Sentry",
-    "sequence": [
-      "S",
-      "W",
-      "D",
-      "D",
-      "W"
-    ]
-  },
-  {
-    "name": "Gatling Sentry",
-    "sequence": [
-      "S",
-      "W",
-      "D",
-      "A"
-    ]
-  },
-  {
-    "name": "Mortar Sentry",
-    "sequence": [
-      "S",
-      "W",
-      "D",
-      "D",
-      "S"
-    ]
-  },
-  {
-    "name": "Guard Dog",
-    "sequence": [
-      "S",
-      "W",
-      "A",
-      "W",
-      "D",
-      "S"
-    ]
-  },
-  {
-    "name": "Autocannon Sentry",
-    "sequence": [
-      "S",
-      "W",
-      "D",
-      "W",
-      "A",
-      "W"
-    ]
-  },
-  {
-    "name": "Rocket Sentry",
-    "sequence": [
-      "S",
-      "W",
-      "D",
-      "D",
-      "A"
-    ]
-  },
-  {
-    "name": "EMS Mortar Sentry",
-    "sequence": [
-      "S",
-      "W",
-      "D",
-      "S",
-      "D"
-    ]
-  },
-  {
-    "name": "Patriot Exosuit",
-    "sequence": [
-      "A",
-      "S",
-      "D",
-      "W",
-      "A",
-      "S",
-      "S"
-    ]
-  },
-  {
-    "name": "Bastion MK XVI",
-    "sequence": ["A", "S", "D", "S", "A", "S", "W", "S", "W"]
-  },
-  {
-    "name": "Breakthrough Exosuit",
-    "sequence": ["A", "S", "D", "A", "D", "S", "W"]
-  },
-  {
-    "name": "Lumberer Exosuit",
-    "sequence": ["A", "S", "D", "W", "D", "A", "W"]
-  },
-    {
-    "name": "Incinerator FRV",
-    "sequence": ["A", "S", "D", "A", "S", "W", "W"]
-  },
-  {
-    "name": "Supply FRV",
-    "sequence": ["A", "S", "A", "A", "S", "W", "D"]
-  },
-  {
-    "name": "Emancipator Exosuit",
-    "sequence": [
-      "A",
-      "S",
-      "D",
-      "W",
-      "A",
-      "S",
-      "W"
-    ]
-  },
-  {
-    "name": "Sterilizer",
-    "sequence": [
-      "S",
-      "A",
-      "W",
-      "S",
-      "A"
-    ]
-  },
-  {
-    "name": "EAT-411",
-    "sequence": ["S", "S", "A", "W", "S"]
-  },
-  {
-    "name": "GL-28",
-    "sequence": ["S", "A", "W", "A", "W", "W"]
-  },
-  {
-    "name": "Guard Dog Breath",
-    "sequence": [
-      "S",
-      "W",
-      "A",
-      "W",
-      "D",
-      "W"
-    ]
-  },
-  {
-    "name": "Directional Shield",
-    "sequence": [
-      "S",
-      "W",
-      "A",
-      "D",
-      "W",
-      "W"
-    ]
-  },
-  {
-    "name": "Anti-Tank Emplacement",
-    "sequence": [
-      "S",
-      "W",
-      "A",
-      "D",
-      "D",
-      "D"
-    ]
-  },
-  {
-    "name": "Flame Sentry",
-    "sequence": [
-      "S",
-      "W",
-      "D",
-      "S",
-      "W",
-      "W"
-    ]
-  },
-  {
-    "name": "Gas Mortar Sentry",
-    "sequence": ["S", "W", "D", "S", "A"]
-  },
-  {
-    "name": "Hellbomb Portable",
-    "sequence": [
-      "S",
-      "D",
-      "W",
-      "W",
-      "W"
-    ]
-  },
-  {
-    "name": "Hover Pack",
-    "sequence": [
-      "S",
-      "W",
-      "W",
-      "S",
-      "A",
-      "D"
-    ]
-  },
-  {
-    "name": "One True Flag",
-    "sequence": [
-      "S",
-      "A",
-      "D",
-      "D",
-      "W"
-    ]
-  },
-  {
-    "name": "40-K Meltagun",
-    "sequence": [
-      "S",
-      "A",
-      "W",
-      "A",
-      "A",
-      "S"
-    ]
-  },
-  {
-    "name": "GL-52 De-Escalator",
-    "sequence": [
-      "S",
-      "D",
-      "W",
-      "A",
-      "D"
-    ]
-  },
-  {
-    "name": "Guard Dog K-9",
-    "sequence": [
-      "S",
-      "W",
-      "A",
-      "W",
-      "D",
-      "A"
-    ]
-  },
-  {
-    "name": "Epoch",
-    "sequence": [
-      "S",
-      "A",
-      "W",
-      "A",
-      "D"
-    ]
-  },
-  {
-    "name": "Bullet Storm",
-    "sequence": ["S", "A", "S", "D", "W", "A"]
-  },
-  {
-    "name": "Laser Sentry",
-    "sequence": [
-      "S",
-      "W",
-      "D",
-      "S",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "name": "Warp Pack",
-    "sequence": [
-      "S",
-      "A",
-      "D",
-      "S",
-      "A",
-      "D"
-    ]
-  },
-  {
-    "name": "Solo Silo",
-    "sequence": [
-      "S",
-      "W",
-      "D",
-      "S",
-      "S"
-    ]
-  },
-  {
-    "name": "Cremator",
-    "sequence": ["S", "S", "D", "S", "W", "W"]
-  },
-  {
-    "name": "Expendable Napalm",
-    "sequence": [
-      "S",
-      "S",
-      "A",
-      "W",
-      "A"
-    ]
-  },
-  {
-    "name": "Speargun",
-    "sequence": [
-      "S",
-      "D",
-      "S",
-      "A",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "name": "Maxigun",
-    "sequence": [
-      "S",
-      "A",
-      "D",
-      "S",
-      "W",
-      "W"
-    ]
-  },
-  {
-    "name": "Defoliation Tool",
-    "sequence": [
-      "S",
-      "A",
-      "D",
-      "D",
-      "S"
-    ]
-  },
-  {
-    "name": "Guard Dog Hot Dog",
-    "sequence": [
-      "S",
-      "W",
-      "A",
-      "W",
-      "A",
-      "A"
-    ]
-  },
-  {
-    "name": "C4 Pack",
-    "sequence": [
-      "S",
-      "D",
-      "W",
-      "W",
-      "D",
-      "W"
-    ]
-  },
-  {
-    "name": "Reinforce",
-    "sequence": [
-      "W",
-      "S",
-      "D",
-      "A",
-      "W"
-    ]
-  },
-  {
-    "name": "SOS Beacon",
-    "sequence": [
-      "W",
-      "S",
-      "D",
-      "W"
-    ]
-  },
-  {
-    "name": "Resupply",
-    "sequence": [
-      "S",
-      "S",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "name": "Eagle Rearm",
-    "sequence": [
-      "W",
-      "W",
-      "A",
-      "W",
-      "D"
-    ]
-  },
-  {
-    "name": "SSSD Delivery",
-    "sequence": [
-      "S",
-      "S",
-      "S",
-      "W",
-      "W"
-    ]
-  },
-  {
-    "name": "Prospecting Drill",
-    "sequence": [
-      "S",
-      "S",
-      "A",
-      "D",
-      "S",
-      "S"
-    ]
-  },
-  {
-    "name": "Super Earth Flag",
-    "sequence": [
-      "S",
-      "W",
-      "S",
-      "W"
-    ]
-  },
-    {
-    "name": "Cargo Container",
-    "sequence": ["W", "W", "S", "S", "D", "S"]
-  },
-  {
-    "name": "Hellbomb",
-    "sequence": [
-      "S",
-      "W",
-      "A",
-      "S",
-      "W",
-      "D",
-      "S",
-      "W"
-    ]
-  },
-  {
-    "name": "Upload Data",
-    "sequence": [
-      "A",
-      "D",
-      "W",
-      "W",
-      "W"
-    ]
-  },
-  {
-    "name": "Seismic Probe",
-    "sequence": [
-      "W",
-      "W",
-      "A",
-      "D",
-      "S",
-      "S"
-    ]
-  },
-  {
-    "name": "SEAF Artillery",
-    "sequence": [
-      "D",
-      "W",
-      "W",
-      "S"
-    ]
-  },
-  {
-    "name": "Hive Breaker Drill",
-    "sequence": [
-      "A",
-      "W",
-      "S",
-      "D",
-      "S",
-      "S"
-    ]
-  },
-  {
-    "name": "Call In Super Destroyer",
-    "sequence": [
-      "W",
-      "W",
-      "S",
-      "S",
-      "A",
-      "D",
-      "A",
-      "D"
-    ]
-  }
+  {"category": "Offensive Permit", "name": "Orbital Confetti", "sequence": ["D", "S", "S", "W", "W", "S", "S", "W", "W"]},
+  {"category": "Offensive Permit", "name": "Orbital Gatling Barrage", "sequence": ["D", "S", "A", "W", "W"]},
+  {"category": "Offensive Permit", "name": "Orbital Gas Strike", "sequence": ["D", "D", "S", "D"]},
+  {"category": "Offensive Permit", "name": "Orbital 120mm HE Barrage", "sequence": ["D", "D", "S", "A", "D", "S"]},
+  {"category": "Offensive Permit", "name": "Orbital Airburst Strike", "sequence": ["D", "D", "D"]},
+  {"category": "Offensive Permit", "name": "Orbital Smoke Strike", "sequence": ["D", "D", "S", "W"]},
+  {"category": "Offensive Permit", "name": "Orbital EMS Strike", "sequence": ["D", "D", "A", "S"]},
+  {"category": "Offensive Permit", "name": "Orbital 380mm HE Barrage", "sequence": ["D", "S", "W", "W", "A", "S", "S"]},
+  {"category": "Offensive Permit", "name": "Orbital Walking Barrage", "sequence": ["D", "S", "D", "S", "D", "S"]},
+  {"category": "Offensive Permit", "name": "Orbital Laser", "sequence": ["D", "S", "W", "D", "S"]},
+  {"category": "Offensive Permit", "name": "Orbital Napalm Barrage", "sequence": ["D", "D", "S", "A", "D", "W"]},
+  {"category": "Offensive Permit", "name": "Orbital Railcannon Strike", "sequence": ["D", "W", "S", "S", "D"]},
+  {"category": "Offensive Permit", "name": "Orbital Precision Strike", "sequence": ["D", "D", "W"]},
+  {"category": "Offensive Permit", "name": "Eagle Fly By", "sequence": ["W", "S", "S", "W", "W", "S", "S", "W", "W"]},
+  {"category": "Offensive Permit", "name": "Eagle Strafing Run", "sequence": ["W", "D", "D"]},
+  {"category": "Offensive Permit", "name": "Eagle Airstrike", "sequence": ["W", "D", "S", "D"]},
+  {"category": "Offensive Permit", "name": "Eagle Cluster Bomb", "sequence": ["W", "D", "S", "S", "D"]},
+  {"category": "Offensive Permit", "name": "Eagle Smoke Strike", "sequence": ["W", "D", "W", "S"]},
+  {"category": "Offensive Permit", "name": "Eagle Gas Airstrike", "sequence": ["W", "D", "A", "D"]},
+  {"category": "Offensive Permit", "name": "Eagle Napalm Airstrike", "sequence": ["W", "D", "S", "W"]},
+  {"category": "Offensive Permit", "name": "Eagle 110mm Rocket Pods", "sequence": ["W", "D", "W", "A"]},
+  {"category": "Offensive Permit", "name": "Eagle 500kg Bomb", "sequence": ["W", "D", "S", "S", "S"]},
+  {"category": "Offensive Permit", "name": "Buzzard Mini-Nuke Strike", "sequence": ["W", "A", "S", "S", "W", "W"]},
+  {"category": "Offensive Permit", "name": "Buzzard Napalm Barrage", "sequence": ["W", "A", "A", "D", "S", "S"]},
+  {"category": "Supply Permit", "name": "MG-43 Machine Gun", "sequence": ["S", "A", "S", "W", "D"]},
+  {"category": "Supply Permit", "name": "EAT-17 Expendable Anti-Tank", "sequence": ["S", "S", "A", "W", "D"]},
+  {"category": "Supply Permit", "name": "M-105 Stalwart", "sequence": ["S", "A", "S", "W", "W", "A"]},
+  {"category": "Supply Permit", "name": "LAS-98 Laser Cannon", "sequence": ["S", "A", "S", "W", "A"]},
+  {"category": "Supply Permit", "name": "APW-1 Anti-Materiel Rifle", "sequence": ["S", "A", "D", "W", "S"]},
+  {"category": "Supply Permit", "name": "GR-8 Recoilless Rifle", "sequence": ["S", "A", "D", "D", "A"]},
+  {"category": "Supply Permit", "name": "GL-21 Grenade Launcher", "sequence": ["S", "A", "W", "A", "S"]},
+  {"category": "Supply Permit", "name": "FLAM-40 Flamethrower", "sequence": ["S", "A", "W", "S", "W"]},
+  {"category": "Supply Permit", "name": "MG-206 Heavy Machine Gun", "sequence": ["S", "A", "W", "S", "S"]},
+  {"category": "Supply Permit", "name": "AC-8 Autocannon", "sequence": ["S", "A", "S", "W", "W", "D"]},
+  {"category": "Supply Permit", "name": "ARC-3 Arc Thrower", "sequence": ["S", "D", "S", "W", "A", "A"]},
+  {"category": "Supply Permit", "name": "LAS-99 Quasar Cannon", "sequence": ["S", "S", "W", "A", "D"]},
+  {"category": "Supply Permit", "name": "RL-77 Airburst Rocket Launcher", "sequence": ["S", "W", "W", "A", "D"]},
+  {"category": "Supply Permit", "name": "MLS-4X Commando", "sequence": ["S", "A", "W", "S", "D"]},
+  {"category": "Supply Permit", "name": "FAF-14 Spear", "sequence": ["S", "S", "W", "S", "S"]},
+  {"category": "Supply Permit", "name": "RS-422 Railgun", "sequence": ["S", "D", "S", "W", "A", "D"]},
+  {"category": "Supply Permit", "name": "StA-X3 W.A.S.P. Launcher", "sequence": ["S", "S", "W", "S", "D"]},
+  {"category": "Supply Permit", "name": "AMW-20 Apex", "sequence": ["S", "A", "A", "W", "S", "A"]},
+  {"category": "Supply Permit", "name": "MGX-42 Bullet Storm", "sequence": ["S", "A", "S", "D", "W", "A"]},
+  {"category": "Supply Permit", "name": "CQC-20 Breaching Hammer", "sequence": ["S", "A", "D", "A", "W"]},
+  {"category": "Supply Permit", "name": "PLAS-45 Epoch", "sequence": ["S", "A", "W", "A", "D"]},
+  {"category": "Supply Permit", "name": "S-11 Speargun", "sequence": ["S", "D", "S", "A", "W", "D"]},
+  {"category": "Supply Permit", "name": "CQC-9 Defoliation Tool", "sequence": ["S", "A", "D", "D", "S"]},
+  {"category": "Supply Permit", "name": "EAT-411 Leveller", "sequence": ["S", "S", "A", "W", "S"]},
+  {"category": "Supply Permit", "name": "TX-41 Sterilizer", "sequence": ["S", "A", "W", "S", "A"]},
+  {"category": "Supply Permit", "name": "EAT-700 Expendable Napalm", "sequence": ["S", "S", "A", "W", "A"]},
+  {"category": "Supply Permit", "name": "GL-52 De-Escalator", "sequence": ["S", "D", "W", "A", "D"]},
+  {"category": "Supply Permit", "name": "M-1000 Maxigun", "sequence": ["S", "A", "D", "S", "W", "W"]},
+  {"category": "Supply Permit", "name": "40-K Meltagun", "sequence": ["S", "A", "W", "A", "A", "S"]},
+  {"category": "Supply Permit", "name": "DI-2 Shield Piercer", "sequence": ["S", "W", "A", "D", "S", "W"]},
+  {"category": "Supply Permit", "name": "B/FLAM-80 Cremator", "sequence": ["S", "S", "D", "S", "W", "W"]},
+  {"category": "Supply Permit", "name": "GL-28 Belt-Fed Grenade Launcher", "sequence": ["S", "A", "W", "A", "W", "W"]},
+  {"category": "Supply Permit", "name": "CQC-1 One True Flag", "sequence": ["S", "A", "D", "D", "W"]},
+  {"category": "Supply Permit", "name": "LAS-44 Nova", "sequence": ["S", "A", "D", "S", "S"]},
+  {"category": "Supply Permit", "name": "B-1 Supply Pack", "sequence": ["S", "A", "S", "W", "W", "S"]},
+  {"category": "Supply Permit", "name": "LIFT-850 Jump Pack", "sequence": ["S", "W", "W", "S", "W"]},
+  {"category": "Supply Permit", "name": "SH-20 Ballistic Shield Backpack", "sequence": ["S", "A", "S", "S", "W", "A"]},
+  {"category": "Supply Permit", "name": "AX/AR-23 Guard Dog", "sequence": ["S", "W", "A", "W", "D", "S"]},
+  {"category": "Supply Permit", "name": "AX/LAS-5 Rover", "sequence": ["S", "W", "A", "W", "D", "D"]},
+  {"category": "Supply Permit", "name": "SH-32 Shield Generator Pack", "sequence": ["S", "W", "A", "D", "A", "D"]},
+  {"category": "Supply Permit", "name": "SH-51 Directional Shield", "sequence": ["S", "W", "A", "D", "W", "W"]},
+  {"category": "Supply Permit", "name": "AX/FLAM-75 Hot Dog", "sequence": ["S", "W", "A", "W", "A", "A"]},
+  {"category": "Supply Permit", "name": "B-100 Portable Hellbomb", "sequence": ["S", "D", "W", "W", "W"]},
+  {"category": "Supply Permit", "name": "AX/ARC-3 K-9", "sequence": ["S", "W", "A", "W", "D", "A"]},
+  {"category": "Supply Permit", "name": "LIFT-860 Hover Pack", "sequence": ["S", "W", "W", "S", "A", "D"]},
+  {"category": "Supply Permit", "name": "AX/TX-13 Dog Breath", "sequence": ["S", "W", "A", "W", "D", "W"]},
+  {"category": "Supply Permit", "name": "LIFT-182 Warp Pack", "sequence": ["S", "A", "D", "S", "A", "D"]},
+  {"category": "Supply Permit", "name": "B/MD C4 Pack", "sequence": ["S", "D", "W", "W", "D", "W"]},
+  {"category": "Supply Permit", "name": "MS-11 Solo Silo", "sequence": ["S", "W", "D", "S", "S"]},
+  {"category": "Supply Permit", "name": "BOM-30 Stone Burner", "sequence": ["S", "D", "W", "S", "S"]},
+  {"category": "Supply Permit", "name": "M-104 Incinerator FRV", "sequence": ["A", "S", "D", "A", "S", "W", "W"]},
+  {"category": "Supply Permit", "name": "TD-110 Maelstrom", "sequence": ["A", "S", "D", "S", "A", "S", "W", "A", "D"]},
+  {"category": "Supply Permit", "name": "EXO-49 Emancipator Exosuit", "sequence": ["A", "S", "D", "W", "A", "S", "W"]},
+  {"category": "Supply Permit", "name": "EXO-45 Patriot Exosuit", "sequence": ["A", "S", "D", "W", "A", "S", "S"]},
+  {"category": "Supply Permit", "name": "M-103 Supply FRV", "sequence": ["A", "S", "A", "A", "S", "W", "D"]},
+  {"category": "Supply Permit", "name": "M-102 Gunner FRV", "sequence": ["A", "S", "D", "S", "D", "S", "W"]},
+  {"category": "Supply Permit", "name": "TD-220 Bastion MK XVI", "sequence": ["A", "S", "D", "S", "A", "S", "W", "S", "W"]},
+  {"category": "Supply Permit", "name": "EXO-55 Breakthrough Exosuit", "sequence": ["A", "S", "D", "A", "D", "S", "W"]},
+  {"category": "Supply Permit", "name": "EXO-51 Lumberer Exosuit", "sequence": ["A", "S", "D", "W", "D", "A", "W"]},
+  {"category": "Defensive Permit", "name": "A/MG-43 Machine Gun Sentry", "sequence": ["S", "W", "D", "D", "W"]},
+  {"category": "Defensive Permit", "name": "A/G-16 Gatling Sentry", "sequence": ["S", "W", "D", "A"]},
+  {"category": "Defensive Permit", "name": "A/AC-8 Autocannon Sentry", "sequence": ["S", "W", "D", "W", "A", "W"]},
+  {"category": "Defensive Permit", "name": "A/M-12 Mortar Sentry", "sequence": ["S", "W", "D", "D", "S"]},
+  {"category": "Defensive Permit", "name": "A/MLS-4X Rocket Sentry", "sequence": ["S", "W", "D", "D", "A"]},
+  {"category": "Defensive Permit", "name": "A/ARC-3 Tesla Tower", "sequence": ["S", "W", "D", "W", "A", "D"]},
+  {"category": "Defensive Permit", "name": "A/M-23 EMS Mortar Sentry", "sequence": ["S", "W", "D", "S", "D"]},
+  {"category": "Defensive Permit", "name": "A/LAS-98 Laser Sentry", "sequence": ["S", "W", "D", "S", "W", "D"]},
+  {"category": "Defensive Permit", "name": "A/FLAM-40 Flame Sentry", "sequence": ["S", "W", "D", "S", "W", "W"]},
+  {"category": "Defensive Permit", "name": "A/GM-17 Gas Mortar Sentry", "sequence": ["S", "W", "D", "S", "A"]},
+  {"category": "Defensive Permit", "name": "MD-6 Anti-Personnel Minefield", "sequence": ["S", "A", "W", "D"]},
+  {"category": "Defensive Permit", "name": "MD-I4 Incendiary Mines", "sequence": ["S", "A", "A", "S"]},
+  {"category": "Defensive Permit", "name": "MD-17 Anti-Tank Mines", "sequence": ["S", "A", "W", "W"]},
+  {"category": "Defensive Permit", "name": "FX-12 Shield Generator Relay", "sequence": ["S", "S", "A", "D", "A", "D"]},
+  {"category": "Defensive Permit", "name": "E/MG-101 HMG Emplacement", "sequence": ["S", "W", "A", "D", "D", "A"]},
+  {"category": "Defensive Permit", "name": "E/GL-21 Grenadier Battlement", "sequence": ["S", "D", "S", "A", "D"]},
+  {"category": "Defensive Permit", "name": "MD-8 Gas Mines", "sequence": ["S", "A", "A", "D"]},
+  {"category": "Defensive Permit", "name": "E/AT-12 Anti-Tank Emplacement", "sequence": ["S", "W", "A", "D", "D", "D"]},
+  {"category": "Other", "name": "Buzzard Rearm", "sequence": ["W", "A", "S", "D", "W", "W"]},
+  {"category": "Other", "name": "Eagle Rearm", "sequence": ["W", "W", "A", "W", "D"]},
+  {"category": "Other", "name": "Call In Super Destroyer", "sequence": ["W", "W", "S", "S", "A", "D", "A", "D"]},
+  {"category": "Other", "name": "Reinforce", "sequence": ["W", "S", "D", "A", "W"]},
+  {"category": "Other", "name": "Resupply", "sequence": ["S", "S", "W", "D"]},
+  {"category": "Other", "name": "SoS Beacon", "sequence": ["W", "S", "D", "W"]},
+  {"category": "Other", "name": "SSSD Delivery", "sequence": ["S", "S", "S", "S", "S", "W", "W"]},
+  {"category": "Other", "name": "Cargo Container", "sequence": ["W", "W", "S", "S", "D", "S"]},
+  {"category": "Other", "name": "Upload Data", "sequence": ["A", "D", "W", "W", "W"]},
+  {"category": "Other", "name": "Tactical Video Camera", "sequence": ["D", "S", "S", "W", "A", "A", "W"]},
+  {"category": "Other", "name": "Tectonic Drill", "sequence": ["W", "S", "W", "S", "W", "S"]},
+  {"category": "Other", "name": "Super Earth Flag", "sequence": ["S", "W", "S", "W"]},
+  {"category": "Other", "name": "NUX-223 Hellbomb", "sequence": ["S", "W", "A", "S", "W", "D", "S", "W"]},
+  {"category": "Other", "name": "Seismic Probe", "sequence": ["W", "W", "A", "D", "S", "S"]},
+  {"category": "Other", "name": "SEAF Artillery", "sequence": ["D", "W", "W", "S"]},
+  {"category": "Other", "name": "Activate E-711 Extraction Drill", "sequence": ["S", "S", "A", "A", "S", "S"]},
+  {"category": "Other", "name": "Reinforcement Pods", "sequence": ["A", "D", "W", "W", "W"]},
+  {"category": "Other", "name": "Prospecting Drill", "sequence": ["S", "S", "A", "D", "S", "S"]},
+  {"category": "Other", "name": "Portable Comms Relay", "sequence": ["W", "W", "S", "S", "A", "A", "S"]},
+  {"category": "Other", "name": "Hive Breaker Drill", "sequence": ["A", "W", "S", "D", "S", "S"]},
+  {"category": "Other", "name": "Dark Fluid Vessel", "sequence": ["W", "A", "D", "S", "W", "W"]},
+  {"category": "Other", "name": "Aquifer Drill", "sequence": ["A", "A", "A", "W", "S", "D", "S", "S"]},
+  {"category": "Other", "name": "Orbital Illumination Flare", "sequence": ["D", "D", "A", "A"]}
 ]

@@ -130,5 +130,84 @@
         <file>StratagemIcons/Incinerator FRV.svg</file>
         <file>StratagemIcons/Lumberer Exosuit.svg</file>
         <file>StratagemIcons/Supply FRV.svg</file>
+        <file>StratagemIcons/Machine Gun.svg</file>
+        <file>StratagemIcons/Expendable Anti-Tank.svg</file>
+        <file>StratagemIcons/Recoilless Rifle.svg</file>
+        <file>StratagemIcons/Autocannon.svg</file>
+        <file>StratagemIcons/Heavy Machine Gun.svg</file>
+        <file>StratagemIcons/Commando.svg</file>
+        <file>StratagemIcons/Railgun.svg</file>
+        <file>StratagemIcons/Jump Pack.svg</file>
+        <file>StratagemIcons/Fast Recon Vehicle.svg</file>
+        <file>StratagemIcons/Supply Pack.svg</file>
+        <file>StratagemIcons/Grenade Launcher.svg</file>
+        <file>StratagemIcons/Laser Cannon.svg</file>
+        <file>StratagemIcons/Incendiary Mines.svg</file>
+        <file>StratagemIcons/Ballistic Shield Backpack.svg</file>
+        <file>StratagemIcons/Quasar Cannon.svg</file>
+        <file>StratagemIcons/Emancipator Exosuit.svg</file>
+        <file>StratagemIcons/Hover Pack.svg</file>
+        <file>StratagemIcons/Epoch.svg</file>
+        <file>StratagemIcons/Expendable Napalm.svg</file>
+        <file>StratagemIcons/Maxigun.svg</file>
+        <file>StratagemIcons/SSSD Delivery.svg</file>
+        <file alias="StratagemIcons/ARC-3 Arc Thrower.svg">StratagemIcons/Arc Thrower.svg</file>
+        <file alias="StratagemIcons/MGX-42 Bullet Storm.svg">StratagemIcons/Bullet Storm.svg</file>
+        <file alias="StratagemIcons/B/FLAM-80 Cremator.svg">StratagemIcons/Cremator.svg</file>
+        <file alias="StratagemIcons/AX/AR-23 Guard Dog.svg">StratagemIcons/Guard Dog.svg</file>
+        <file alias="StratagemIcons/AX/LAS-5 Rover.svg">StratagemIcons/Guard Dog Rover.svg</file>
+        <file alias="StratagemIcons/AX/FLAM-75 Hot Dog.svg">StratagemIcons/Guard Dog Hot Dog.svg</file>
+        <file alias="StratagemIcons/AX/ARC-3 K-9.svg">StratagemIcons/Guard Dog K-9.svg</file>
+        <file alias="StratagemIcons/AX/TX-13 Dog Breath.svg">StratagemIcons/Guard Dog Breath.svg</file>
+        <file alias="StratagemIcons/B/MD C4 Pack.svg">StratagemIcons/C4 Pack.svg</file>
+        <file alias="StratagemIcons/M-104 Incinerator FRV.svg">StratagemIcons/Incinerator FRV.svg</file>
+        <file alias="StratagemIcons/M-103 Supply FRV.svg">StratagemIcons/Supply FRV.svg</file>
+        <file alias="StratagemIcons/M-102 Gunner FRV.svg">StratagemIcons/M-102 Fast Recon Vehicle.svg</file>
+        <file alias="StratagemIcons/TD-220 Bastion MK XVI.svg">StratagemIcons/Bastion MK XVI.svg</file>
+        <file alias="StratagemIcons/EXO-55 Breakthrough Exosuit.svg">StratagemIcons/Breakthrough Exosuit.svg</file>
+        <file alias="StratagemIcons/EXO-51 Lumberer Exosuit.svg">StratagemIcons/Lumberer Exosuit.svg</file>
+        <file alias="StratagemIcons/A/MG-43 Machine Gun Sentry.svg">StratagemIcons/Machine Gun Sentry.svg</file>
+        <file alias="StratagemIcons/A/G-16 Gatling Sentry.svg">StratagemIcons/Gatling Sentry.svg</file>
+        <file alias="StratagemIcons/A/AC-8 Autocannon Sentry.svg">StratagemIcons/Autocannon Sentry.svg</file>
+        <file alias="StratagemIcons/A/M-12 Mortar Sentry.svg">StratagemIcons/Mortar Sentry.svg</file>
+        <file alias="StratagemIcons/A/MLS-4X Rocket Sentry.svg">StratagemIcons/Rocket Sentry.svg</file>
+        <file alias="StratagemIcons/A/ARC-3 Tesla Tower.svg">StratagemIcons/Tesla Tower.svg</file>
+        <file alias="StratagemIcons/A/M-23 EMS Mortar Sentry.svg">StratagemIcons/EMS Mortar Sentry.svg</file>
+        <file alias="StratagemIcons/A/LAS-98 Laser Sentry.svg">StratagemIcons/Laser Sentry.svg</file>
+        <file alias="StratagemIcons/A/FLAM-40 Flame Sentry.svg">StratagemIcons/Flame Sentry.svg</file>
+        <file alias="StratagemIcons/A/GM-17 Gas Mortar Sentry.svg">StratagemIcons/Gas Mortar Sentry.svg</file>
+        <file alias="StratagemIcons/E/MG-101 HMG Emplacement.svg">StratagemIcons/HMG Emplacement.svg</file>
+        <file alias="StratagemIcons/E/GL-21 Grenadier Battlement.svg">StratagemIcons/Grenadier Battlement.svg</file>
+        <file alias="StratagemIcons/E/AT-12 Anti-Tank Emplacement.svg">StratagemIcons/Anti-Tank Emplacement.svg</file>
+        <file alias="StratagemIcons/NUX-223 Hellbomb.svg">StratagemIcons/Hellbomb.svg</file>
+        <file alias="StratagemIcons/Orbital 120mm HE Barrage.svg">StratagemIcons/Orbital 120mm HE Barrage.svg</file>
+        <file alias="StratagemIcons/Orbital 380mm HE Barrage.svg">StratagemIcons/Orbital 380mm HE Barrage.svg</file>
+        <file alias="StratagemIcons/Eagle 110mm Rocket Pods.svg">StratagemIcons/Eagle 110mm Rocket Pods.svg</file>
+        <file alias="StratagemIcons/Eagle 500kg Bomb.svg">StratagemIcons/Eagle 500kg Bomb.svg</file>
+        <file alias="StratagemIcons/APW-1 Anti-Materiel Rifle.svg">StratagemIcons/APW-1 Anti-Materiel Rifle.svg</file>
+        <file alias="StratagemIcons/AC-8 Autocannon.svg">StratagemIcons/AC-8 Autocannon.svg</file>
+        <file alias="StratagemIcons/PLAS-45 Epoch.svg">StratagemIcons/PLAS-45 Epoch.svg</file>
+        <file alias="StratagemIcons/SH-20 Ballistic Shield Backpack.svg">StratagemIcons/SH-20 Ballistic Shield Backpack.svg</file>
+        <file alias="StratagemIcons/SH-32 Shield Generator Pack.svg">StratagemIcons/SH-32 Shield Generator Pack.svg</file>
+        <file alias="StratagemIcons/SH-51 Directional Shield.svg">StratagemIcons/SH-51 Directional Shield.svg</file>
+        <file alias="StratagemIcons/MS-11 Solo Silo.svg">StratagemIcons/MS-11 Solo Silo.svg</file>
+        <file alias="StratagemIcons/FX-12 Shield Generator Relay.svg">StratagemIcons/FX-12 Shield Generator Relay.svg</file>
+        <file alias="StratagemIcons/SoS Beacon.svg">StratagemIcons/SoS Beacon.svg</file>
+        <file>StratagemIcons/AMW-20 Apex.svg</file>
+        <file>StratagemIcons/Activate E-711 Extraction Drill.svg</file>
+        <file>StratagemIcons/Aquifer Drill.svg</file>
+        <file>StratagemIcons/BOM-30 Stone Burner.svg</file>
+        <file>StratagemIcons/Buzzard Mini-Nuke Strike.svg</file>
+        <file>StratagemIcons/Buzzard Napalm Barrage.svg</file>
+        <file>StratagemIcons/Buzzard Rearm.svg</file>
+        <file>StratagemIcons/DI-2 Shield Piercer.svg</file>
+        <file>StratagemIcons/Eagle Fly By.svg</file>
+        <file>StratagemIcons/Eagle Gas Airstrike.svg</file>
+        <file>StratagemIcons/LAS-44 Nova.svg</file>
+        <file>StratagemIcons/Orbital Confetti.svg</file>
+        <file>StratagemIcons/Portable Comms Relay.svg</file>
+        <file>StratagemIcons/Reinforcement Pods.svg</file>
+        <file>StratagemIcons/TD-110 Maelstrom.svg</file>
+        <file>StratagemIcons/Tactical Video Camera.svg</file>
     </qresource>
 </RCC>
