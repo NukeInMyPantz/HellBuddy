@@ -1,0 +1,16 @@
+HOW TO MAKE A RELEASE ZIP
+
+Do NOT double-click release.bat.
+Open the "Qt 6.9.1 (MinGW)" command prompt from the Start menu.
+Run these one at a time, pressing Enter after each:
+
+cd /d D:\Program-Files\GitHub\HellBuddy
+set PATH=%PATH%;D:\Program-Files\Qt\Tools\CMake_64\bin
+DevTools\release.bat
+
+Before running:
+- Build in Release in Qt Creator first.
+- Make any .json edits in the JsonData folder.
+
+The zip is created in the build folder.
+Upload it to Releases on GitHub for your friend.

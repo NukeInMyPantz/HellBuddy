@@ -5,7 +5,7 @@ REM Build the final .exe
 
 REM Build and data directories (relative to project root)
 set PROJECT_ROOT=%~dp0..
-set BUILD_DIR=%PROJECT_ROOT%\build\Desktop_Qt_6_9_1_MinGW_64_bit-Release
+set BUILD_DIR=%PROJECT_ROOT%\build\Desktop_Qt_6_9_1_MinGW_64_bit_Release
 set JSON_DATA_DIR=%PROJECT_ROOT%\JsonData
 
 REM Get project info
