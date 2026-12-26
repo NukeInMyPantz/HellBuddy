@@ -1,6 +1,8 @@
 #include "mainwindow.h"
 #include "ui_mainwindow.h"
 #include <QTimer>
+#include <QMessageBox>
+#include "theme.h"
 
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent)
@@ -103,14 +105,14 @@ MainWindow::MainWindow(QWidget *parent)
 
         //Setup keybind
         int keybindKeyCode = stringHexToInt(keybindObject["key_code"].toString());
-        if (!RegisterHotKey( // https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-registerhotkey
+        if (keybindKeyCode > 0 && !RegisterHotKey( // https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-registerhotkey
                 reinterpret_cast<HWND>(this->winId()), // window handle
                 i,                                              // hotkey ID (must be unique)
                 0,                                              // modifiers (e.g. MOD_CONTROL | MOD_ALT)
                 keybindKeyCode)) {                              // key code
             qDebug() << "Failed to register hotkey!";
         }
-        if (!RegisterHotKey( // https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-registerhotkey
+        if (keybindKeyCode > 0 && !RegisterHotKey( // https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-registerhotkey
                 reinterpret_cast<HWND>(this->winId()), // window handle
                 i + 100,                                              // hotkey ID (must be unique)
                 MOD_SHIFT,                                              // shift modifier
@@ -189,6 +191,7 @@ MainWindow::MainWindow(QWidget *parent)
             QJsonArray keys = QJsonDocument::fromJson(f.readAll()).object().value("keybinds").toArray();
             for (int i = 0; i < 8; ++i) {
                 int vk = stringHexToInt(keys[i].toObject()["key_code"].toString());
+                if (vk <= 0) continue;
                 RegisterHotKey(hwnd, i, 0, vk);
                 RegisterHotKey(hwnd, i + 100, MOD_SHIFT, vk);
             }
@@ -196,6 +199,40 @@ MainWindow::MainWindow(QWidget *parent)
         active = inGame;
     });
     focusTimer->start(200);
+
+    themeMain(this);
+
+    auto *resetBtn = new QPushButton("RESET KEYBINDS", this);
+    resetBtn->setFocusPolicy(Qt::NoFocus);
+    resetBtn->setMinimumHeight(24);
+    centralWidget()->layout()->addWidget(resetBtn);
+    setFixedSize(270, 570);
+    connect(resetBtn, &QPushButton::clicked, this, [this]() {
+        const char *letters[8] = {"T", "Y", "H", "N", "U", "J", "M", "K"};
+        const char *codes[8] = {"0x54", "0x59", "0x48", "0x4E", "0x55", "0x4A", "0x4D", "0x4B"};
+
+        listeningForInput = false;
+        if (auto *popup = findChild<QLabel*>("rebindPopup")) popup->hide();
+
+        QString path = QCoreApplication::applicationDirPath() + "/user_data.json";
+        QFile file(path);
+        if (!file.open(QIODevice::ReadOnly)) return;
+        QJsonObject root = QJsonDocument::fromJson(file.readAll()).object();
+        file.close();
+
+        QJsonArray keybinds;
+        HWND hwnd = reinterpret_cast<HWND>(winId());
+        for (int i = 0; i < 8; ++i) {
+            keybinds.append(QJsonObject{{"letter", letters[i]}, {"key_code", codes[i]}});
+            findChild<QPushButton*>(QString("keybindBtn%1").arg(i))->setText(letters[i]);
+            // the focus timer registers the new keys when you return to the game
+            UnregisterHotKey(hwnd, i);
+            UnregisterHotKey(hwnd, i + 100);
+        }
+        root["keybinds"] = keybinds;
+        if (file.open(QIODevice::WriteOnly | QIODevice::Truncate))
+            file.write(QJsonDocument(root).toJson());
+    });
 }
 
 MainWindow::~MainWindow()
@@ -324,7 +361,19 @@ void MainWindow::onKeybindClicked(int number) {
     QString btnName = QString("keybindBtn%1").arg(number);
     QPushButton *keybindBtn = this->findChild<QPushButton*>(btnName);
     oldKeybindBtnText = keybindBtn->text();
-    keybindBtn->setText("<press key>");
+
+    // Popup over the window. A child label, so keyboard focus stays here
+    auto *popup = findChild<QLabel*>("rebindPopup");
+    if (!popup) {
+        popup = new QLabel("Press a key to re-bind\n\n(Esc to cancel)", this);
+        popup->setObjectName("rebindPopup");
+        popup->setAlignment(Qt::AlignCenter);
+        popup->setStyleSheet("background: #121920; color: #ffd92e; border: 2px solid #ffd92e;"
+                             "font-size: 14px; font-weight: bold;");
+    }
+    popup->setGeometry((width() - 220) / 2, (height() - 100) / 2, 220, 100);
+    popup->show();
+    popup->raise();
 
     //Listen for input
     listeningForInput = true;
@@ -491,6 +540,7 @@ void MainWindow::mouseReleaseEvent(QMouseEvent *event)
 void MainWindow::keyPressEvent(QKeyEvent *event) {
     if (event->key() == Qt::Key_Escape) {
         listeningForInput = false;
+        if (auto *popup = findChild<QLabel*>("rebindPopup")) popup->hide();
         if (!oldKeybindBtnText.isEmpty()) {
             selectedKeybindBtn->setText(oldKeybindBtnText);
         }
@@ -518,6 +568,28 @@ void MainWindow::keyPressEvent(QKeyEvent *event) {
     }
 
     listeningForInput = false;
+    if (auto *popup = findChild<QLabel*>("rebindPopup")) popup->hide();
+
+    // Is another stratagem already using this key?
+    int other = -1;
+    for (int i = 0; i <= 7; ++i) {
+        auto *b = findChild<QPushButton*>(QString("keybindBtn%1").arg(i));
+        if (i != selectedKeybindNumber && b->text() == keyText) other = i;
+    }
+    if (other >= 0) {
+        QMessageBox box(this);
+        box.setWindowTitle("HellBuddy");
+        box.setText(QString("Keybind %1 is already used by slot %2.").arg(keyText).arg(other + 1));
+        auto *replace = box.addButton("Replace", QMessageBox::AcceptRole);
+        box.addButton("Cancel", QMessageBox::RejectRole);
+        box.exec();
+        if (box.clickedButton() != replace) return;
+
+        findChild<QPushButton*>(QString("keybindBtn%1").arg(other))->setText("-");
+        UnregisterHotKey(reinterpret_cast<HWND>(this->winId()), other);
+        UnregisterHotKey(reinterpret_cast<HWND>(this->winId()), other + 100);
+    }
+
     selectedKeybindBtn->setText(keyText);
     oldKeybindBtnText = selectedKeybindBtn->text();
 
@@ -573,6 +645,8 @@ void MainWindow::keyPressEvent(QKeyEvent *event) {
 
     // Replace element
     keybinds[selectedKeybindNumber] = newKeybind;
+    if (other >= 0) // clear the slot that had this key
+        keybinds[other] = QJsonObject{{"letter", "-"}, {"key_code", "0x0"}};
 
     // Update root object
     root["keybinds"] = keybinds;

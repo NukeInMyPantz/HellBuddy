@@ -2,6 +2,7 @@
 #include "ui_stratagempicker.h"
 
 #include "mainwindow.h"
+#include "theme.h"
 
 StratagemPicker::StratagemPicker(MainWindow *mainWindow, QWidget *parent)
     : QWidget(parent),
@@ -61,6 +62,8 @@ StratagemPicker::StratagemPicker(MainWindow *mainWindow, QWidget *parent)
             this->close();
         });
     }
+
+    themePicker(this);
 }
 
 StratagemPicker::~StratagemPicker()
